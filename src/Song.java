@@ -44,7 +44,7 @@ public class Song {
             return 0.0;
         }
         else {
-            return (double) (likes/plays);
+            return (double) likes/plays;
         }
     }
 
