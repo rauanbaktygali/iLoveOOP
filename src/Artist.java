@@ -26,24 +26,20 @@ public class Artist {
         return name + " (" + genre + " since " + debutYear + ")";
     }
 
-    public Artist(String name, String genre, int debutYear){
-        if (name == null || name.isBlank()){
-            this.name = "Unkonwn artist";
-        }
-        else {
+    public Artist(String name, String genre, int debutYear) {
+        if (name == null || name.isBlank()) {
+            this.name = "Unknown artist";
+        } else {
             this.name = name;
         }
-        if (genre == null || genre.isBlank()){
-            this.genre = "Other";
-        }
-        else {
+        if (genre == null || genre.isBlank()) {
+            this.genre = "other";
+        } else {
             this.genre = genre;
         }
-
-        if (debutYear >= 1900 && debutYear <= 2026){
+        if (debutYear >= 1900 && debutYear <= 2026) {
             this.debutYear = debutYear;
-        }
-        else{
+        } else {
             this.debutYear = 0;
         }
     }
